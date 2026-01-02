@@ -332,7 +332,7 @@ static void msm_restart_prepare(const char *cmd)
 	printk(KERN_EMERG "ztemt: %s:%d: need_warm_reset=%s \n",__func__,__LINE__,need_warm_reset==true?"true":"false");
 #endif
 
-#ifdef CONFIG_MACH_LENOVO_KUNTAO
+#if defined(CONFIG_MACH_NUBIA_NX551J) || defined(CONFIG_MACH_NUBIA_NX549J)
 	if (in_panic)
 		need_warm_reset = true;
 #endif
@@ -349,7 +349,7 @@ static void msm_restart_prepare(const char *cmd)
 			qpnp_pon_set_restart_reason(
 				PON_RESTART_REASON_BOOTLOADER);
 			__raw_writel(0x77665500, restart_reason);
-#ifdef CONFIG_MACH_LENOVO_KUNTAO
+#if defined(CONFIG_MACH_NUBIA_NX551J) || defined(CONFIG_MACH_NUBIA_NX549J)
 			/* set reboot_bl flag in PMIC for cold reset */
 			qpnp_pon_store_extra_reset_info(RESET_EXTRA_REBOOT_BL_REASON,
 				RESET_EXTRA_REBOOT_BL_REASON);
