@@ -3387,8 +3387,8 @@ static int fsg_bind(struct usb_configuration *c, struct usb_function *f)
 		fsg_common_set_inquiry_string(fsg->common, "nubia", "Android");
 #else
 		fsg_common_set_inquiry_string(fsg->common, NULL, NULL);
-	}
 #endif
+	}
 	if (!fsg->common->thread_task) {
 		fsg->common->state = FSG_STATE_IDLE;
 		fsg->common->thread_task =
