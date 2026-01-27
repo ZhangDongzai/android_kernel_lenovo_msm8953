@@ -28,9 +28,7 @@
 					fsmgr_flags = "wait,verify";
 					status = "ok";
 				};
-				vendor {
-					dev = "/dev/block/platform/soc/7824900.sdhci/by-name/oem";
-				};
+                                /delete-node/ vendor;
                         };
                 };
         };
