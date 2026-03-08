@@ -62,6 +62,7 @@ enum pon_restart_reason {
 
 #if defined(CONFIG_MACH_NUBIA_NX551J) || defined(CONFIG_MACH_NUBIA_NX549J)
 #define RESET_EXTRA_REBOOT_BL_REASON	BIT(2)
+#define RESET_EXTRA_LAST_REBOOT_REASON	BIT(4)
 #endif
 
 #ifdef CONFIG_QPNP_POWER_ON
